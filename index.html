@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSync AI – Career Guidance & Skill Gap Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <!-- Landing Page Section -->
+    <section id="landing" class="section active">
+        <div class="container">
+            <h1>SkillSync AI</h1>
+            <p class="subtitle">Career Guidance & Skill Gap Analyzer</p>
+            <p class="description">Discover your ideal career path through our intelligent assessment. Analyze your skills, interests, and passions to find the perfect match and bridge any gaps.</p>
+            <button id="start-btn" class="btn primary">Start Assessment</button>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section">
+        <div class="container">
+            <h2>Skill Assessment Quiz</h2>
+            <div id="question-container">
+                <div class="question">
+                    <h3 id="question-text">Question will appear here</h3>
+                    <div id="options" class="options">
+                        <!-- Options will be dynamically added -->
+                    </div>
+                </div>
+            </div>
+            <div class="quiz-controls">
+                <button id="prev-btn" class="btn secondary" disabled>Previous</button>
+                <span id="progress">1 / 10</span>
+                <button id="next-btn" class="btn primary">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="section">
+        <div class="container">
+            <h2>Your Career Recommendations</h2>
+            <div id="career-suggestions">
+                <!-- Career suggestions will be added here -->
+            </div>
+            <div id="skill-analysis">
+                <h3>Skill Gap Analysis</h3>
+                <!-- Skill analysis will be added here -->
+            </div>
+            <div id="roadmap">
+                <h3>Career Roadmap</h3>
+                <!-- Roadmap will be added here -->
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
